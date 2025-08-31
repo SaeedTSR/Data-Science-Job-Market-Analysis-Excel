@@ -45,9 +45,6 @@ Special thanks to Luke for creating such a useful and practical course for aspir
 - High-demand skills like **SQL, Python, AWS, and Machine Learning** are strongly correlated with higher salaries.  
 - Employers value multi-skilled candidates — more skills per job often means higher pay.  
 
-## 📷 Screenshots
-![salary-dashboard](1_Dashboard\1_Salary_Dashboard_Final_Dashboard.gif)
-
 ## 👤 Author
 **Saeed Roostaei**  
 - [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/saeed-roostaei-8b46b2227?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BUMhGi4eZQTutv%2FKL9NwfDg%3D%3D)
